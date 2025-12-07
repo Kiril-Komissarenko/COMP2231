@@ -1,0 +1,19 @@
+Algorithm,Data Size,Initial State,Execution Time (ms),Comparisons (.compareTo()),Swaps
+Shell Sort,10,Sorted,0.0141,22,0
+Shell Sort,10,Unsorted,0.0101,61,13
+Shell Sort,100,Sorted,0.0193,503,0
+Shell Sort,100,Unsorted,0.1037,2508,377
+Shell Sort,1000,Sorted,0.3159,8006,0
+Shell Sort,1000,Unsorted,1.7778,52813,5899
+Bubble Sort,10,Sorted,0.0084,45,0
+Bubble Sort,10,Unsorted,0.0069,45,19
+Bubble Sort,100,Sorted,0.124,4950,0
+Bubble Sort,100,Unsorted,0.2143,4950,2270
+Bubble Sort,1000,Sorted,10.7176,499500,0
+Bubble Sort,1000,Unsorted,7.8778,499500,247139
+Bubble Sort 2,10,Sorted,0.0064,9,0
+Bubble Sort 2,10,Unsorted,0.0037,35,19
+Bubble Sort 2,100,Sorted,0.0059,99,0
+Bubble Sort 2,100,Unsorted,0.1717,4830,2270
+Bubble Sort 2,1000,Sorted,0.0288,999,0
+Bubble Sort 2,1000,Unsorted,10.9427,497960,247139
